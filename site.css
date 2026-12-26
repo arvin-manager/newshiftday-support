@@ -125,3 +125,5 @@ footer a { margin-left: auto; }
 @media (max-width: 700px) { .punch-hero { grid-template-columns: 1fr; gap: 28px; } .punch-hero-preview { width: min(100%, 260px); margin: 0 auto; } }
 
 .punch-hero h1 { text-wrap: balance; }
+
+@media (max-width: 700px) { nav { flex-wrap: wrap; justify-content: flex-start; gap: 8px 16px; } nav a { white-space: nowrap; } }
