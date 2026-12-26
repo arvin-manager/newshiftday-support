@@ -251,9 +251,16 @@ function el(tag, text, parent, className) {
   main.innerHTML = "";
 
   if (page === "home") {
-    el("h1", d.tag, main);
-    const intro = el("p", d.intro, main);
+    const hero = el("section", null, main, "punch-hero");
+    const copy = el("div", null, hero);
+    el("h1", d.tag, copy);
+    const intro = el("p", d.intro, copy);
     intro.id = "intro";
+    const store = el("a", "App Store", copy, "button");
+    store.href = "https://apps.apple.com/app/id6847122066";
+    const preview = el("img", null, hero, "punch-hero-preview");
+    preview.src = "punchpay-preview.webp";
+    preview.alt = d.name + " — App Store";
     const ul = el("ul", null, main, "features");
     d.features.forEach((item, idx) => {
       const li = el("li", null, ul);
