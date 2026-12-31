@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Free Overtime Pay &amp; Shift Wage Calculator｜Hourly, Night Differential &amp; Regional Rules｜PunchPay</title>
+  <meta name="description" content="Free online overtime pay and shift wage calculator. Compute regular pay, 1.5x/2.0x overtime tiers, night shift differentials and allowances — with built-in statutory presets for Taiwan, Japan, South Korea and Hong Kong. Runs 100% locally in your browser.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#2d50e6">
+  <meta name="apple-itunes-app" content="app-id=6847122066, affiliate-data=pt=129045021&amp;ct=punchpay_calc_en">
+  <link rel="canonical" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-en.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-tw.html">
+  <link rel="alternate" hreflang="zh-HK" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-hk.html">
+  <link rel="alternate" hreflang="ja" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-ja.html">
+  <link rel="alternate" hreflang="ko" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-ko.html">
+  <link rel="alternate" hreflang="en" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-en.html">
+  <link rel="sitemap" type="application/xml" href="https://arvin-manager.github.io/newshiftday-support/sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PunchPay">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Free Overtime Pay &amp; Shift Wage Calculator｜PunchPay">
+  <meta property="og:description" content="Calculate regular pay, tiered overtime, holiday double-time and night shift differentials instantly in your browser.">
+  <meta property="og:url" content="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-en.html">
+  <meta property="og:image" content="https://arvin-manager.github.io/newshiftday-support/preview-en.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Overtime Pay &amp; Shift Wage Calculator｜PunchPay">
+  <meta name="twitter:description" content="Instant itemized overtime, double-time and night differential calculator with TW/JP/KR/HK and custom presets.">
+  <meta name="twitter:image" content="https://arvin-manager.github.io/newshiftday-support/preview-en.webp">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="tools.css">
+  <script defer src="calculator.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "PunchPay Overtime Pay & Shift Wage Calculator",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "inLanguage": "en",
+        "url": "https://arvin-manager.github.io/newshiftday-support/overtime-calculator-en.html",
+        "description": "Free client-side calculator for regular hours, tiered overtime, holiday premiums, night differentials and allowances with custom or regional rules."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "PunchPay", "item": "https://arvin-manager.github.io/newshiftday-support/en.html" },
+          { "@type": "ListItem", "position": 2, "name": "Overtime Pay Calculator", "item": "https://arvin-manager.github.io/newshiftday-support/overtime-calculator-en.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is hourly rate derived from a monthly salary?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Divide your base monthly salary by your statutory or contractual monthly hours divisor — commonly 173.33 hours (40h/week × 52 ÷ 12), 240 hours in Taiwan, 160–173.3 hours in Japan, or 209 hours in South Korea."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does night shift differential stack with overtime?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In jurisdictions such as Japan (+0.25x for 22:00–05:00) and South Korea (+0.50x for 22:00–06:00 at 5+ employee workplaces), night differentials stack on top of overtime multipliers. Enter the night-window hours in the Night Differential field to add that stacked premium."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand-link" href="en.html">
+      <img src="icon.png" alt="PunchPay app icon" width="40" height="40">
+      <span>PunchPay</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="en.html">Overview</a>
+      <a href="overtime-calculator-en.html" aria-current="page">Overtime Calculator</a>
+      <a href="support.html?lang=en">Support</a>
+      <a href="privacy.html?lang=en">Privacy</a>
+    </nav>
+    <nav class="lang-nav" aria-label="Language switcher">
+      <a href="overtime-calculator-tw.html" lang="zh-TW" hreflang="zh-TW">台灣</a>
+      <a href="overtime-calculator-hk.html" lang="zh-HK" hreflang="zh-HK">香港</a>
+      <a href="overtime-calculator-ja.html" lang="ja" hreflang="ja">日本語</a>
+      <a href="overtime-calculator-ko.html" lang="ko" hreflang="ko">한국어</a>
+      <span aria-current="page">EN</span>
+    </nav>
+  </header>
+
+  <main id="content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="en.html">PunchPay</a>
+      <span aria-hidden="true">/</span>
+      <span>Overtime Pay &amp; Shift Wage Calculator</span>
+    </nav>
+
+    <h1>Free Overtime Pay &amp; Shift Wage Calculator</h1>
+    <p class="lead">Estimate regular pay, tiered overtime, holiday double-time and night shift differentials with transparent formulas. Switch between custom multipliers or statutory presets for Taiwan, Japan, South Korea and Hong Kong — 100% private in your browser.</p>
+
+    <section class="calc-grid" aria-label="Overtime pay calculator">
+      <form id="calc-form" class="calc-panel" data-region="EN">
+        <div class="preset-bar" aria-label="Quick presets">
+          <button type="button" class="preset-btn active" data-preset='{"preset":"custom","wageMode":"hourly","wage":22,"divisor":173.33,"regHours":40,"ot1Hours":6,"ot2Hours":0,"nightHours":4,"ot1Mult":1.5,"ot2Mult":2.0,"nightExtra":0.25,"allowance":0}'>40h + 6h OT (1.5×)</button>
+          <button type="button" class="preset-btn" data-preset='{"preset":"tw","wageMode":"monthly","wage":36000,"divisor":240,"regHours":0,"ot1Hours":2,"ot2Hours":2,"nightHours":0,"allowance":0}'>Taiwan (NT$36k, 4h OT)</button>
+          <button type="button" class="preset-btn" data-preset='{"preset":"jp","wageMode":"hourly","wage":1300,"divisor":160,"regHours":80,"ot1Hours":10,"ot2Hours":0,"nightHours":8,"allowance":0}'>Japan (¥1,300 + Night)</button>
+          <button type="button" class="preset-btn" data-preset='{"preset":"kr","wageMode":"hourly","wage":10500,"divisor":209,"regHours":40,"ot1Hours":6,"ot2Hours":0,"nightHours":4,"allowance":0}'>Korea (₩10,500 + Night)</button>
+        </div>
+
+        <div class="form-grid">
+          <div class="field full">
+            <label for="en-preset">Rule Preset</label>
+            <select id="en-preset" name="preset">
+              <option value="custom" selected>Custom Multipliers (USD / General)</option>
+              <option value="tw">Taiwan Statutory (4/3 &amp; 5/3, TWD)</option>
+              <option value="jp">Japan MHLW (1.25× / 1.50× + 0.25× Night, JPY)</option>
+              <option value="kr">South Korea 5+ Staff (1.5× / 2.0× + 0.5× Night, KRW)</option>
+              <option value="hk">Hong Kong Contract OT (HKD)</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label>Pay Basis</label>
+            <div class="segmented" role="radiogroup" aria-label="Pay basis">
+              <label><input type="radio" name="wageMode" value="hourly" checked> Hourly Rate</label>
+              <label><input type="radio" name="wageMode" value="monthly"> Monthly Salary</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="en-wage">Hourly Rate / Monthly Salary</label>
+            <input id="en-wage" name="wage" type="number" inputmode="decimal" min="0" step="0.5" value="22" required>
+          </div>
+
+          <div class="field" data-monthly-only hidden>
+            <label for="en-divisor">Monthly Hours Divisor</label>
+            <input id="en-divisor" name="divisor" type="number" inputmode="decimal" min="1" max="744" step="0.5" value="173.33">
+            <small>173.33 (US 40h/wk) · 240 (TW) · 160 (JP) · 209 (KR)</small>
+          </div>
+
+          <div class="field">
+            <label for="en-reg">Regular Hours (× 1.0)</label>
+            <input id="en-reg" name="regHours" type="number" inputmode="decimal" min="0" max="400" step="0.5" value="40">
+          </div>
+
+          <div class="field">
+            <label for="en-ot1">Tier 1 Overtime Hours</label>
+            <input id="en-ot1" name="ot1Hours" type="number" inputmode="decimal" min="0" max="400" step="0.5" value="6">
+          </div>
+
+          <div class="field">
+            <label for="en-ot2">Tier 2 / Holiday Hours</label>
+            <input id="en-ot2" name="ot2Hours" type="number" inputmode="decimal" min="0" max="400" step="0.5" value="0">
+          </div>
+
+          <div class="field">
+            <label for="en-night">Night Differential Hours</label>
+            <input id="en-night" name="nightHours" type="number" inputmode="decimal" min="0" max="400" step="0.5" value="4">
+          </div>
+
+          <div class="field" data-custom-mult>
+            <label for="en-ot1m">Tier 1 Multiplier</label>
+            <input id="en-ot1m" name="ot1Mult" type="number" inputmode="decimal" min="1" max="5" step="0.05" value="1.5">
+          </div>
+
+          <div class="field" data-custom-mult>
+            <label for="en-ot2m">Tier 2 Multiplier</label>
+            <input id="en-ot2m" name="ot2Mult" type="number" inputmode="decimal" min="1" max="5" step="0.05" value="2.0">
+          </div>
+
+          <div class="field" data-custom-mult>
+            <label for="en-nm">Night Extra (+×)</label>
+            <input id="en-nm" name="nightExtra" type="number" inputmode="decimal" min="0" max="3" step="0.05" value="0.25">
+          </div>
+
+          <div class="field">
+            <label for="en-allow">Allowances / Stipend (optional)</label>
+            <input id="en-allow" name="allowance" type="number" inputmode="decimal" min="0" step="5" value="0">
+          </div>
+        </div>
+      </form>
+
+      <aside class="result-panel" aria-live="polite">
+        <div class="result-total-label">Estimated Gross Total</div>
+        <div id="calc-total" class="result-total">$1,100.00</div>
+        <div id="calc-sub" class="result-sub" data-rate-label="Base hourly rate">Base hourly rate: $22/h</div>
+        <ul id="calc-breakdown" class="breakdown-list" data-empty="Enter hours above to calculate.">
+          <li>
+            <div class="breakdown-name"><span>Regular hours (× 1.00)</span><span class="breakdown-formula">$22 × 40h</span></div>
+            <span class="breakdown-val">$880.00</span>
+          </li>
+          <li>
+            <div class="breakdown-name"><span>Tier 1 overtime (× 1.5)</span><span class="breakdown-formula">$22 × 6h × 1.5</span></div>
+            <span class="breakdown-val">$198.00</span>
+          </li>
+          <li>
+            <div class="breakdown-name"><span>Night differential (+0.25×)</span><span class="breakdown-formula">$22 × 4h × 0.25</span></div>
+            <span class="breakdown-val">$22.00</span>
+          </li>
+        </ul>
+        <p id="calc-note" class="result-note">Custom overtime and night differential multipliers. Set your exact contract or local statutory rates.</p>
+        <div class="result-actions">
+          <button type="button" id="copy-summary" class="button button-secondary" data-copied="Copied!">Copy Breakdown</button>
+          <a class="button" href="https://apps.apple.com/us/app/id6847122066?pt=129045021&amp;ct=punchpay_calc_en&amp;mt=8">Track Automatically on iOS</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>How is hourly rate derived from a monthly salary?</summary>
+          <p>Divide your base monthly salary by your statutory or contractual monthly hours divisor — commonly 173.33 hours (40h/week × 52 ÷ 12), 240 hours in Taiwan, 160–173.3 hours in Japan, or 209 hours in South Korea.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does night shift differential stack with overtime?</summary>
+          <p>In jurisdictions such as Japan (+0.25x for 22:00–05:00) and South Korea (+0.50x for 22:00–06:00 at 5+ employee workplaces), night differentials stack on top of overtime multipliers. Enter the night-window hours in the Night Differential field to add that stacked premium.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-box">
+      <h2>Track every shift and paycheck automatically on your iPhone</h2>
+      <p>PunchPay runs 100% offline with zero sign-up, widgets, shift calendar rotations and PDF/Excel/.ics exports.</p>
+      <div class="hero-actions">
+        <a class="button" href="https://apps.apple.com/us/app/id6847122066?pt=129045021&amp;ct=punchpay_calc_en&amp;mt=8">Download Free on App Store</a>
+        <a class="button button-secondary" href="en.html">Explore PunchPay</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-row">
+      <span>© 2026 arvin-manager · PunchPay</span>
+      <div class="footer-links">
+        <a href="en.html">Overview</a>
+        <a href="support.html?lang=en">Support</a>
+        <a href="privacy.html?lang=en">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

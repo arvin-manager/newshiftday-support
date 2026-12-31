@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>台灣勞基法加班費計算機｜平日 1.34／1.67、休息日與國定假日免費試算｜打卡算薪</title>
+  <meta name="description" content="免費線上台灣勞基法加班費計算機：支援月薪（÷240 自動換算時薪）與時薪制，一鍵試算平日加班（4/3、5/3）、休息日（4/3、5/3、8/3）、國定假日與例假日出勤加班費，列出每段完整算式，無廣告免註冊。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#2d50e6">
+  <meta name="apple-itunes-app" content="app-id=6847122066, affiliate-data=pt=129045021&amp;ct=punchpay_calc_tw">
+  <link rel="canonical" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-tw.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-tw.html">
+  <link rel="alternate" hreflang="zh-HK" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-hk.html">
+  <link rel="alternate" hreflang="ja" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-ja.html">
+  <link rel="alternate" hreflang="ko" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-ko.html">
+  <link rel="alternate" hreflang="en" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-en.html">
+  <link rel="sitemap" type="application/xml" href="https://arvin-manager.github.io/newshiftday-support/sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="打卡算薪 PunchPay">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="台灣勞基法加班費計算機｜平日・休息日・國定假日免費試算">
+  <meta property="og:description" content="輸入月薪或時薪與加班時數，立即依台灣《勞動基準法》第 24、39、40 條展開平日、休息日與國定假日分段加班費明細。">
+  <meta property="og:url" content="https://arvin-manager.github.io/newshiftday-support/overtime-calculator-tw.html">
+  <meta property="og:image" content="https://arvin-manager.github.io/newshiftday-support/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="台灣勞基法加班費計算機｜平日・休息日・國定假日免費試算">
+  <meta name="twitter:description" content="支援月薪 ÷ 240 與時薪制，即時展開台灣勞基法 4/3、5/3、8/3 分段加班費算式。">
+  <meta name="twitter:image" content="https://arvin-manager.github.io/newshiftday-support/og-cover.png">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="tools.css">
+  <script defer src="calculator.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "台灣勞基法加班費計算機",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
+        "inLanguage": "zh-TW",
+        "url": "https://arvin-manager.github.io/newshiftday-support/overtime-calculator-tw.html",
+        "description": "免費線上台灣勞基法加班費計算工具，支援月薪 ÷ 240 與時薪制，依平日、休息日、國定假日及例假日即時展開每段加班費公式。"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "打卡算薪", "item": "https://arvin-manager.github.io/newshiftday-support/" },
+          { "@type": "ListItem", "position": 2, "name": "台灣勞基法加班費計算機", "item": "https://arvin-manager.github.io/newshiftday-support/overtime-calculator-tw.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "月薪制加班費的「平日每小時工資額」怎麼算？為什麼要除以 240？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "依台灣勞動部函釋，一般月薪制勞工每月工資涵蓋 30 日、每日 8 小時，因此平日每小時工資額為「月薪總額 ÷ 30 ÷ 8 = 月薪 ÷ 240」。例如月薪 NT$36,000，平日每小時工資額即為 NT$150。計算基準應包含本薪與屬經常性給與之津貼（如全勤獎金、伙食津貼等）。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "平日加班是乘以 1.34／1.67 還是 4/3／5/3？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "依《勞動基準法》第 24 條規定，法定標準為「加給 1/3 以上（即 4/3 ≈ 1.3333 倍）」及「加給 2/3 以上（即 5/3 ≈ 1.6667 倍）」。實務上部分公司會簡化為 1.34 與 1.67（對勞工更有利），本計算機採用法定精確分數 4/3 與 5/3，並同時提供無條件進位參考值方便核對。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "休息日加班 9 小時以上為什麼是 2.67 倍（8/3）？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "因為月薪制勞工的月薪只包含休息日「8 小時內」的原本工資，不含第 9 小時以後的本薪。依勞基法第 24 條第 2 項，休息日第 9 至 12 小時除原本加給的 5/3 外，還須補發當小時 1 倍本薪，合計 1 + 5/3 = 8/3（約 2.67 倍）。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "國定假日只上班 4 小時，加班費要怎麼算？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "依《勞動基準法》第 39 條，月薪制勞工只要經同意於國定假日出勤，8 小時以內不論出勤 1 小時或 8 小時，雇主均須加發「1 日工資（即 8 小時薪資）」；若是時薪制勞工，則依實際出勤時數加倍發給（2 倍時薪）。超過 8 小時的部分則再依平日加班倍率 4/3、5/3 計算。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#content">跳到主要內容</a>
+  <header class="site-header">
+    <a class="brand-link" href="./">
+      <img src="icon.png" alt="打卡算薪圖示" width="40" height="40">
+      <span>打卡算薪</span>
+    </a>
+    <nav class="main-nav" aria-label="主要導覽">
+      <a href="./">功能介紹</a>
+      <a href="overtime-calculator-tw.html" aria-current="page">加班費計算機</a>
+      <a href="support.html?lang=zh-TW">使用支援</a>
+      <a href="privacy.html?lang=zh-TW">隱私權政策</a>
+    </nav>
+    <nav class="lang-nav" aria-label="語言切換">
+      <span aria-current="page">台灣</span>
+      <a href="overtime-calculator-hk.html" lang="zh-HK" hreflang="zh-HK">香港</a>
+      <a href="overtime-calculator-ja.html" lang="ja" hreflang="ja">日本語</a>
+      <a href="overtime-calculator-ko.html" lang="ko" hreflang="ko">한국어</a>
+      <a href="overtime-calculator-en.html" lang="en" hreflang="en">EN</a>
+    </nav>
+  </header>
+
+  <main id="content">
+    <nav class="breadcrumb" aria-label="目前位置">
+      <a href="./">打卡算薪</a>
+      <span aria-hidden="true">/</span>
+      <span>台灣勞基法加班費計算機</span>
+    </nav>
+
+    <h1>台灣勞基法加班費計算機</h1>
+    <p class="lead">輸入月薪或時薪，選擇平日、休息日、國定假日或例假日，立即依台灣《勞動基準法》第 24、39、40 條算出分段加班費與完整算式。所有運算皆在瀏覽器本機完成，不傳送任何薪資資料。</p>
+
+    <section class="calc-grid" aria-label="加班費試算工具">
+      <form id="calc-form" class="calc-panel" data-region="TW">
+        <div class="preset-bar" aria-label="常見情景範例">
+          <button type="button" class="preset-btn active" data-preset='{"wageMode":"monthly","wage":36000,"divisor":240,"dayType":"weekday","hours":3,"allowance":0}'>月薪 36K 平日加班 3h</button>
+          <button type="button" class="preset-btn" data-preset='{"wageMode":"monthly","wage":42000,"divisor":240,"dayType":"rest","hours":8,"allowance":0}'>月薪 42K 休息日 8h</button>
+          <button type="button" class="preset-btn" data-preset='{"wageMode":"monthly","wage":36000,"divisor":240,"dayType":"holiday","hours":6,"allowance":0}'>國定假日出勤 6h</button>
+          <button type="button" class="preset-btn" data-preset='{"wageMode":"hourly","wage":210,"divisor":240,"dayType":"weekday","hours":10,"allowance":0}'>時薪 210 做滿 10h</button>
+        </div>
+
+        <div class="form-grid">
+          <div class="field full">
+            <label>計薪方式</label>
+            <div class="segmented" role="radiogroup" aria-label="計薪方式">
+              <label><input type="radio" name="wageMode" value="monthly" checked> 月薪制（÷ 240）</label>
+              <label><input type="radio" name="wageMode" value="hourly"> 時薪制</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="tw-wage">月薪總額 / 時薪（NT$）</label>
+            <input id="tw-wage" name="wage" type="number" inputmode="decimal" min="0" step="100" value="36000" required>
+            <small>月薪請填包含經常性津貼之總額</small>
+          </div>
+
+          <div class="field" data-monthly-only>
+            <label for="tw-divisor">月薪換算時數基準</label>
+            <input id="tw-divisor" name="divisor" type="number" inputmode="decimal" min="1" max="744" step="1" value="240">
+            <small>勞動部標準為 30 日 × 8 小時 = 240</small>
+          </div>
+
+          <div class="field full">
+            <label for="tw-daytype">出勤日別</label>
+            <select id="tw-daytype" name="dayType">
+              <option value="weekday" selected>平日加班（勞基法 §24 I：前 2h × 4/3、第 3h 起 × 5/3）</option>
+              <option value="rest">休息日加班（勞基法 §24 II：4/3、5/3、第 9h 起 8/3）</option>
+              <option value="holiday">國定假日／特休出勤（勞基法 §39：8h 內加發 1 日／雙倍）</option>
+              <option value="regularRest">例假日天災事變出勤（勞基法 §40：加倍＋補假 1 日）</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label id="hours-label" for="tw-hours" data-ot-label="當日加班時數（不含正常 8 小時）" data-total-label="當日出勤總時數（小時）">當日加班時數（不含正常 8 小時）</label>
+            <input id="tw-hours" name="hours" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="3" required>
+            <small>可輸入小數，如 1.5 小時（1 小時 30 分）</small>
+          </div>
+
+          <div class="field">
+            <label for="tw-allowance">額外誤餐／交通津貼（選填，NT$）</label>
+            <input id="tw-allowance" name="allowance" type="number" inputmode="decimal" min="0" step="10" value="0">
+            <small>不計倍率，直接計入當日合計</small>
+          </div>
+        </div>
+      </form>
+
+      <aside class="result-panel" aria-live="polite">
+        <div class="result-total-label">預估金額</div>
+        <div id="calc-total" class="result-total">NT$650</div>
+        <div id="calc-sub" class="result-sub" data-rate-label="平日每小時工資額" data-ceil-label="無條件進位參考">平日每小時工資額: NT$150/h</div>
+        <ul id="calc-breakdown" class="breakdown-list" data-empty="請輸入工時立即試算。">
+          <li>
+            <div class="breakdown-name">
+              <span>平日加班前 2 小時（× 4/3）</span>
+              <span class="breakdown-formula">NT$150 × 2h × 4/3</span>
+            </div>
+            <span class="breakdown-val">NT$400</span>
+          </li>
+          <li>
+            <div class="breakdown-name">
+              <span>平日加班第 3 小時起（× 5/3）</span>
+              <span class="breakdown-formula">NT$150 × 1h × 5/3</span>
+            </div>
+            <span class="breakdown-val">NT$250</span>
+          </li>
+        </ul>
+        <p id="calc-note" class="result-note">月薪制平日 8 小時本薪已含於月薪，此處為延長工時應「額外加發」之加班費（依勞基法第 24 條第 1 項）。</p>
+        <div class="result-actions">
+          <button type="button" id="copy-summary" class="button button-secondary" data-copied="已複製明細">複製試算明細</button>
+          <a class="button" href="https://apps.apple.com/tw/app/id6847122066?pt=129045021&amp;ct=punchpay_calc_tw&amp;mt=8">用 App 每天自動累計</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>台灣勞基法加班費倍率速查表</h2>
+        <p>參考《勞動基準法》第 24、39、40 條最低法定標準，雇主與勞工另約定優於法定倍率者從其約定。</p>
+      </div>
+      <div class="rules-box">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>出勤日別</th>
+                <th>第 1–2 小時</th>
+                <th>第 3–8 小時</th>
+                <th>第 9–12 小時</th>
+                <th>備註</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>平日加班</strong>（第 9 小時起）</td>
+                <td>× 4/3（約 1.34 倍）</td>
+                <td>第 3–4h：× 5/3（約 1.67 倍）</td>
+                <td>法定上限每日總工時 12 小時</td>
+                <td>正常 8 小時內領原薪</td>
+              </tr>
+              <tr>
+                <td><strong>休息日出勤</strong></td>
+                <td>× 4/3（約 1.34 倍）</td>
+                <td>× 5/3（約 1.67 倍）</td>
+                <td>× 8/3（約 2.67 倍）</td>
+                <td>依實際出勤分鐘核實計算</td>
+              </tr>
+              <tr>
+                <td><strong>國定假日／特休</strong></td>
+                <td colspan="2">8 小時內：月薪制加發 1 日薪（時薪制 2 倍）</td>
+                <td>第 9–10h × 4/3、第 11–12h × 5/3</td>
+                <td>月薪制未滿 8h 仍加發 1 日薪</td>
+              </tr>
+              <tr>
+                <td><strong>例假日</strong>（限天災事變）</td>
+                <td colspan="2">8 小時內加倍工資＋事後補假 1 日</td>
+                <td>第 9h 起 × 2 倍</td>
+                <td>一般情形禁止例假日出勤</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note" style="margin-top:14px;margin-bottom:0;">試算結果僅供個人核對薪資單參考，不構成法律意見。官方最新試算請參閱<a href="https://calcr2.mol.gov.tw/Index" rel="noopener noreferrer">勞動部加班費試算系統</a>。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>台灣加班費常見問題</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>月薪制加班費的「平日每小時工資額」怎麼算？為什麼要除以 240？</summary>
+          <p>依台灣勞動部函釋，一般月薪制勞工每月工資涵蓋 30 日、每日 8 小時，因此平日每小時工資額為「月薪總額 ÷ 30 ÷ 8 = 月薪 ÷ 240」。例如月薪 NT$36,000，平日每小時工資額即為 NT$150。計算基準應包含本薪與屬經常性給與之津貼（如全勤獎金、伙食津貼等）。</p>
+        </details>
+        <details class="faq-item">
+          <summary>平日加班是乘以 1.34／1.67 還是 4/3／5/3？</summary>
+          <p>依《勞動基準法》第 24 條規定，法定標準為「加給 1/3 以上（即 4/3 ≈ 1.3333 倍）」及「加給 2/3 以上（即 5/3 ≈ 1.6667 倍）」。實務上部分公司會簡化為 1.34 與 1.67（對勞工更有利），本計算機採用法定精確分數 4/3 與 5/3，並同時提供無條件進位參考值方便核對。</p>
+        </details>
+        <details class="faq-item">
+          <summary>休息日加班 9 小時以上為什麼是 2.67 倍（8/3）？</summary>
+          <p>因為月薪制勞工的月薪只包含休息日「8 小時內」的原本工資，不含第 9 小時以後的本薪。依勞基法第 24 條第 2 項，休息日第 9 至 12 小時除原本加給的 5/3 外，還須補發當小時 1 倍本薪，合計 1 + 5/3 = 8/3（約 2.67 倍）。</p>
+        </details>
+        <details class="faq-item">
+          <summary>國定假日只上班 4 小時，加班費要怎麼算？</summary>
+          <p>依《勞動基準法》第 39 條，月薪制勞工只要經同意於國定假日出勤，8 小時以內不論出勤 1 小時或 8 小時，雇主均須加發「1 日工資（即 8 小時薪資）」；若是時薪制勞工，則依實際出勤時數加倍發給（2 倍時薪）。超過 8 小時的部分則再依平日加班倍率 4/3、5/3 計算。</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-box">
+      <h2>想把整個月的打卡、輪班與加班費自動累計？</h2>
+      <p>打卡算薪 iOS App 內建台灣法定節假日與勞基法加班費引擎，免登入無廣告，發薪日前自動幫你算好本期實領。</p>
+      <div class="hero-actions">
+        <a class="button" href="https://apps.apple.com/tw/app/id6847122066?pt=129045021&amp;ct=punchpay_calc_tw&amp;mt=8">免費下載打卡算薪 App</a>
+        <a class="button button-secondary" href="./">認識完整功能</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-row">
+      <span>© 2026 arvin-manager · 打卡算薪（PunchPay）</span>
+      <div class="footer-links">
+        <a href="./">功能介紹</a>
+        <a href="support.html?lang=zh-TW">使用支援</a>
+        <a href="privacy.html?lang=zh-TW">隱私權政策</a>
+      </div>
+    </div>
+    <div class="sibling-apps" aria-label="相關免費工具">
+      <span>其他免費線上工具：</span>
+      <a href="https://arvin-manager.github.io/work-hours-calculator/">工時與時薪計算機</a>
+      <a href="https://arvin-manager.github.io/shiftlog-support/rotating-shift-tw.html">做二休二班表產生器</a>
+      <a href="https://arvin-manager.github.io/shiftlog-support/night-shift-hours-tw.html">跨日夜班工時計算器</a>
+    </div>
+  </footer>
+</body>
+</html>

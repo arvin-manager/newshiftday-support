@@ -3,38 +3,110 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="打卡算薪（PunchPay）官方使用支援與常見問題。">
+  <title>打卡算薪（PunchPay）使用支援、操作教學與常見問題</title>
+  <meta name="description" content="打卡算薪（PunchPay）官方使用支援與常見問題：涵蓋上班下班打卡與計薪單位設定、固定班自動排程與循環輪班、勞基法加班費算式與單班薪資覆寫、桌面小工具、PDF／Excel／.ics 匯出與 JSON 本機備份還原。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#2d50e6">
-  <title>打卡算薪 · 使用支援</title>
+  <meta name="apple-itunes-app" content="app-id=6847122066, affiliate-data=pt=129045021&amp;ct=punchpay_support">
+  <link rel="canonical" href="https://arvin-manager.github.io/newshiftday-support/support.html">
+  <link rel="sitemap" type="application/xml" href="https://arvin-manager.github.io/newshiftday-support/sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="打卡算薪 PunchPay">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="打卡算薪（PunchPay）使用支援與常見問題">
+  <meta property="og:description" content="快速開始、打卡確認計薪工時、輪班批次排班、薪資試算免責說明、提醒設定與 JSON 備份還原完整指南。">
+  <meta property="og:url" content="https://arvin-manager.github.io/newshiftday-support/support.html">
+  <meta property="og:image" content="https://arvin-manager.github.io/newshiftday-support/og-cover.png">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "打卡算薪使用支援與常見問題",
+        "url": "https://arvin-manager.github.io/newshiftday-support/support.html",
+        "inLanguage": "zh-TW"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "打卡算薪", "item": "https://arvin-manager.github.io/newshiftday-support/" },
+          { "@type": "ListItem", "position": 2, "name": "使用支援", "item": "https://arvin-manager.github.io/newshiftday-support/support.html" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body data-page="help">
-  <header>
-    <img src="icon.png" alt="打卡算薪">
-    <span id="brand">打卡算薪</span>
-    <nav aria-label="Navigation">
-      <a id="homeLink" href="index.html">Overview</a>
-      <a id="helpLink" href="support.html" aria-current="page">Support</a>
-      <a id="privacyLink" href="privacy.html">Privacy</a>
+  <a class="skip-link" href="#content">跳到主要內容</a>
+  <header class="site-header">
+    <a class="brand-link" id="brandLink" href="./">
+      <img src="icon.png" alt="打卡算薪圖示" width="40" height="40">
+      <span id="brand">打卡算薪</span>
+    </a>
+    <nav class="main-nav" aria-label="主要導覽">
+      <a id="homeLink" href="./">功能介紹</a>
+      <a id="calcLink" href="overtime-calculator-tw.html">加班費計算機</a>
+      <a id="helpLink" href="support.html?lang=zh-TW" aria-current="page">使用支援</a>
+      <a id="privacyLink" href="privacy.html?lang=zh-TW">隱私權政策</a>
     </nav>
     <select id="language" aria-label="Language">
-      <option value="zh-TW">繁體中文（台灣）</option>
+      <option value="zh-TW" selected>繁體中文（台灣）</option>
       <option value="zh-HK">繁體中文（香港）</option>
       <option value="ja">日本語</option>
       <option value="ko">한국어</option>
       <option value="en">English</option>
     </select>
   </header>
-  <main id="content">
-    <noscript>
-      <h1>PunchPay (打卡算薪) Support</h1>
-      <p>For help or bug reports, please open an issue at <a href="https://github.com/arvin-manager/newshiftday-support/issues">GitHub Issues</a>.</p>
-    </noscript>
+
+  <main id="content" class="narrow">
+    <h1>使用幫助與常見問題</h1>
+    <div class="card-list">
+      <section class="card">
+        <h2>快速開始與工作模式</h2>
+        <p>首次開啟依引導設定工作地區（台灣／香港／日本／韓國）、排班模式（固定班／輪班／彈性）、計薪方式與發薪週期即可開始使用。選擇「固定班」後，系統會自動依您設定的每週工作日帶出近期班次與當日進度。</p>
+      </section>
+      <section class="card">
+        <h2>上班下班打卡、計薪單位與修改下班時間</h2>
+        <p>前往「打卡」頁即可記錄上班、休息與下班打卡，並保留實際打卡時間。下班打卡時可選擇以「標準班次時長」、「實際打卡時長」或「自訂時數」計薪；您也可在工作設定中調整計薪單位（實際分鐘／15 分／30 分／1 小時），下班後亦支援「更新下班打卡」隨時修正。</p>
+      </section>
+      <section class="card">
+        <h2>月曆多選、批次排班與循環輪班</h2>
+        <p>進入「月曆」可左右滑動切換月份；長按日期或點選「批次排班」即可多選日期並套用預設班次或循環輪班（例如做二休二、早晚休），同時顯示四地法定節假日，也可將班表匯出為 <code>.ics</code> 檔案匯入系統行事曆。</p>
+      </section>
+      <section class="card">
+        <h2>薪資明細、單班覆寫與免責說明</h2>
+        <p>點開任一班次即可查看正常工時、加班倍率、津貼與扣款的完整算式；若與公司實際計法不同，可直接編輯覆寫該班薪資。所有試算僅供個人核對參考，不構成法律或稅務建議，實際金額請以雇主薪資單與當地法規為準。</p>
+      </section>
+      <section class="card">
+        <h2>小工具、彈性提醒、金額隱私與照片備註</h2>
+        <p>支援 iOS 桌面小工具與即時動態顯示當日班次進度；可在首頁與薪資卡片一鍵切換金額隱私遮罩。於「設定 → 提醒」可自訂每週工作日、每天或每月特定日提醒與節假日自動跳過；附加的備註照片僅儲存在您的本機裝置內。</p>
+      </section>
+      <section class="card">
+        <h2>匯出報表與 JSON 本機備份</h2>
+        <p>支援將工時、薪資明細與收支匯出為 PDF 或 Excel；更換裝置或移除 App 前，請務必到「設定 → 資料備份與還原」匯出 JSON 備份檔案並妥善保存。</p>
+      </section>
+    </div>
+    <section class="contact">
+      <h2>使用支援</h2>
+      <p class="note">GitHub 議題頁為公開空間，請勿張貼薪資單原圖、個人身分資訊或其他隱私內容。</p>
+      <a class="button" href="https://github.com/arvin-manager/newshiftday-support/issues" rel="noopener noreferrer">前往 GitHub 回報問題</a>
+    </section>
   </main>
-  <footer>
-    <span>© 2026 arvin-manager · 打卡算薪</span>
-    <a href="https://github.com/arvin-manager/newshiftday-support">GitHub</a>
+
+  <footer class="site-footer">
+    <div class="footer-row">
+      <span id="footerBrand">© 2026 arvin-manager · 打卡算薪</span>
+      <div class="footer-links">
+        <a href="./">功能介紹</a>
+        <a href="overtime-calculator-tw.html">加班費計算機</a>
+        <a href="privacy.html?lang=zh-TW">隱私權政策</a>
+        <a href="https://github.com/arvin-manager/newshiftday-support" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
   </footer>
   <script src="site.js"></script>
 </body>

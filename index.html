@@ -3,41 +3,300 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="打卡算薪（PunchPay）：離線優先的工時打卡、排班日曆、薪資試算與個人收支紀錄工具。">
+  <title>打卡算薪 App｜工時打卡、輪班日曆、台灣勞基法加班費與薪資試算</title>
+  <meta name="description" content="打卡算薪（PunchPay）是一款免登入、無廣告、資料留本機的 iOS 工時打卡與薪資試算 App。支援上班下班打卡、輪班排班月曆、台灣勞基法 1.34／1.67 平日與休息日加班費試算、小工具、PDF／Excel／.ics 匯出與個人收支對帳。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#2d50e6">
-  <title>打卡算薪 · 功能介紹</title>
+  <meta name="apple-itunes-app" content="app-id=6847122066, affiliate-data=pt=129045021&amp;ct=punchpay_web_tw">
+  <link rel="canonical" href="https://arvin-manager.github.io/newshiftday-support/">
+  <link rel="alternate" hreflang="zh-TW" href="https://arvin-manager.github.io/newshiftday-support/">
+  <link rel="alternate" hreflang="zh-HK" href="https://arvin-manager.github.io/newshiftday-support/zh-hk.html">
+  <link rel="alternate" hreflang="ja" href="https://arvin-manager.github.io/newshiftday-support/ja.html">
+  <link rel="alternate" hreflang="ko" href="https://arvin-manager.github.io/newshiftday-support/ko.html">
+  <link rel="alternate" hreflang="en" href="https://arvin-manager.github.io/newshiftday-support/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://arvin-manager.github.io/newshiftday-support/">
+  <link rel="sitemap" type="application/xml" href="https://arvin-manager.github.io/newshiftday-support/sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="打卡算薪 PunchPay">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="打卡算薪 App｜工時打卡、輪班日曆與台灣勞基法加班費試算">
+  <meta property="og:description" content="免帳號、無廣告、完全離線。一鍵打卡確認計薪工時、輪班日曆批次排班、自動依台灣勞基法試算平日與休息日加班費，並整合收支對帳。">
+  <meta property="og:url" content="https://arvin-manager.github.io/newshiftday-support/">
+  <meta property="og:image" content="https://arvin-manager.github.io/newshiftday-support/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="打卡算薪 App：班表、工時與薪資一頁就對得上">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="打卡算薪 App｜工時打卡、輪班日曆與台灣勞基法加班費試算">
+  <meta name="twitter:description" content="免帳號、無廣告、本機優先的 iOS 工時、輪班與薪資試算工具，支援台灣、香港、日本、韓國勞動基準。">
+  <meta name="twitter:image" content="https://arvin-manager.github.io/newshiftday-support/og-cover.png">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "打卡算薪 PunchPay",
+        "url": "https://arvin-manager.github.io/newshiftday-support/",
+        "inLanguage": "zh-TW"
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "打卡算薪 - 工時記錄與薪資計算",
+        "alternateName": "PunchPay",
+        "operatingSystem": "iOS",
+        "applicationCategory": "ProductivityApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TWD"
+        },
+        "installUrl": "https://apps.apple.com/tw/app/id6847122066?pt=129045021&ct=punchpay_web_tw&mt=8",
+        "url": "https://arvin-manager.github.io/newshiftday-support/",
+        "image": "https://arvin-manager.github.io/newshiftday-support/icon.png",
+        "screenshot": "https://arvin-manager.github.io/newshiftday-support/preview-zh-tw.webp",
+        "inLanguage": ["zh-TW", "zh-HK", "ja", "ko", "en"],
+        "description": "免帳號、無廣告、資料留本機的 iOS 工時打卡、輪班排班日曆、台灣勞基法加班費試算與個人收支紀錄工具。",
+        "featureList": [
+          "上班休息下班一鍵打卡與實際打卡時間保留",
+          "下班打卡自選標準班次、實際工時或自訂時數計薪",
+          "固定班自動排程、循環輪班與月曆多選批次排班",
+          "台灣勞基法平日 4/3 與 5/3、休息日與國定假日加班費明細試算",
+          "iOS 主畫面小工具、即時動態與金額隱私遮罩",
+          "PDF、Excel 報表、.ics 行事曆匯出與 JSON 本機備份"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "打卡算薪需要註冊帳號或連網嗎？資料會上傳嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不需要註冊，也沒有廣告與跨 App 追蹤。您的班表、打卡紀錄、薪資費率、收支與備註照片全部儲存在您自己的 iPhone 本機，完全可離線使用；僅在更新四地公開法定節假日快取時，唯讀發送地區代碼與年份。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "提前上班或延後下班打卡，會不會造成加班時數計算不準？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不會。下班打卡時會彈出確認視窗，讓您直接選擇依「標準班次時長」、「實際打卡時長」或「自訂時數」計薪，也可設定依實際分鐘、15／30／60 分鐘為計算單位，下班後也能隨時修改下班打卡時間，同時保留原始打卡時間戳記。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "支援台灣勞基法的平日、休息日與國定假日加班費試算嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "支援。打卡算薪內建台灣、香港、日本、韓國勞動基準與法定節假日，依月薪 ÷ 240 或時薪自動分階試算平日加班（前 2 小時 4/3、第 3 小時起 5/3）、休息日（4/3、5/3、8/3）與國定假日出勤，每一筆班次都列出透明薪資算式，也能自訂公司約定倍率或覆寫單班薪資。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "可以同時記錄多份兼職打工或固定班嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。您可以為正職、兼職或不同門市分別建立工作檔案，各自設定固定班、輪班或彈性排班、不同時薪／月薪／計件費率與發薪週期，並在月曆與報表中分別或合併統計。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body data-page="home">
-  <header>
-    <img src="icon.png" alt="打卡算薪">
-    <span id="brand">打卡算薪</span>
-    <nav aria-label="Navigation">
-      <a id="homeLink" href="index.html">Overview</a>
-      <a id="helpLink" href="support.html">Support</a>
-      <a id="privacyLink" href="privacy.html">Privacy</a>
-      <a href="https://apps.apple.com/app/id6847122066">App Store</a>
+<body>
+  <a class="skip-link" href="#content">跳到主要內容</a>
+  <header class="site-header">
+    <a class="brand-link" href="./">
+      <img src="icon.png" alt="打卡算薪圖示" width="40" height="40">
+      <span>打卡算薪</span>
+    </a>
+    <nav class="main-nav" aria-label="主要導覽">
+      <a href="./" aria-current="page">功能介紹</a>
+      <a href="overtime-calculator-tw.html">加班費計算機</a>
+      <a href="support.html?lang=zh-TW">使用支援</a>
+      <a href="privacy.html?lang=zh-TW">隱私權政策</a>
     </nav>
-    <select id="language" aria-label="Language">
-      <option value="zh-TW">繁體中文（台灣）</option>
-      <option value="zh-HK">繁體中文（香港）</option>
-      <option value="ja">日本語</option>
-      <option value="ko">한국어</option>
-      <option value="en">English</option>
-    </select>
+    <nav class="lang-nav" aria-label="語言切換">
+      <span aria-current="page">台灣</span>
+      <a href="zh-hk.html" lang="zh-HK" hreflang="zh-HK">香港</a>
+      <a href="ja.html" lang="ja" hreflang="ja">日本語</a>
+      <a href="ko.html" lang="ko" hreflang="ko">한국어</a>
+      <a href="en.html" lang="en" hreflang="en">EN</a>
+    </nav>
   </header>
+
   <main id="content">
-    <noscript>
-      <h1>打卡算薪（PunchPay）</h1>
-      <p>Personal work hours, shift calendar, payroll estimator and spending records stored locally on your device.</p>
-      <p><a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></p>
-    </noscript>
+    <section class="punch-hero">
+      <div>
+        <span class="eyebrow">iOS 離線優先 · 免帳號 · 無廣告</span>
+        <h1>打卡、輪班與加班費，一頁就對得上薪資單</h1>
+        <p class="lead">專為台灣、香港、日本、韓國上班族、輪班與打工兼職設計。日常上下班打卡自動確認計薪工時，月曆批次排班與循環輪班一次搞定，並依《勞動基準法》即時拆解每一筆正常薪資、平日／休息日加班費與實領明細。</p>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/tw/app/id6847122066?pt=129045021&amp;ct=punchpay_web_tw&amp;mt=8">在 App Store 免費下載</a>
+          <a class="button button-secondary" href="overtime-calculator-tw.html">線上試算台灣加班費 →</a>
+        </div>
+        <ul class="trust-strip">
+          <li>免費使用，免註冊登入</li>
+          <li>本機儲存，無廣告無追蹤</li>
+          <li>內建台・港・日・韓法定假日</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img class="punch-hero-preview" src="preview-zh-tw.webp" alt="打卡算薪 iPhone 畫面：今日工時、本期累計、下一班次與近期紀錄" width="440" height="957" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>為真實出勤與對薪資單而設計</h2>
+        <p>從早九晚六固定班、餐飲門市多段班到醫院與工廠循環輪班，把工時、薪資與收支收進同一本乾淨的工具。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-num">01 · 精準打卡</span>
+          <h3>一鍵上下班打卡，下班自選計薪時長</h3>
+          <p>完整記錄實際上班、休息與下班打卡時間。提早到班或晚幾分鐘離開不用怕算錯：下班時可選標準班次時數、實際打卡或自訂時長，支援 1 分鐘／15 分／30 分／1 小時彈性計薪單位，下班後也能隨時修正打卡時間。</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-num">02 · 排班與小工具</span>
+          <h3>固定班自動排程、循環輪班與主畫面小工具</h3>
+          <p>固定班設定後自動帶出每個工作日班次；輪班族可用月曆左右滑動、多選日期批次排班與循環週期（如做二休二、早晚休），內建四地法定假日。搭配 iOS 桌面小工具與即時動態，不用開 App 就看到當班進度與下班時間。</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-num">03 · 透明算薪</span>
+          <h3>台灣勞基法分段加班費，每班算式一目了然</h3>
+          <p>支援月薪、時薪、日薪與計件，自動拆解正常工時、平日 4/3 與 5/3 加班、休息日 4/3・5/3・8/3、國定假日加倍、津貼與扣款。點開班次詳情即見完整算式，對不上公司規定還能直接覆寫單班薪資或自訂倍率。</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-num">04 · 隱私與匯出</span>
+          <h3>收支對帳、PDF／Excel／.ics 匯出與本機備份</h3>
+          <p>發薪日核對實領入帳與個人收支，提供首頁與薪資頁一鍵金額隱私遮罩。一鍵匯出 PDF 對帳單、Excel 工時明細或 <code>.ics</code> 班表至 Apple 行事曆，並可隨時匯出 JSON 備份留在自己手上。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>內建台灣、香港、日本、韓國計薪規則對照</h2>
+        <p>出差、跨區工作或打工度假皆可獨立切換工作地區與法定倍率，亦允許依僱傭合約自訂更高標準。</p>
+      </div>
+      <div class="rules-box">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>適用地區</th>
+                <th>平日加班／超時</th>
+                <th>休息日／假日出勤</th>
+                <th>特色支援</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>台灣（TW）</strong></td>
+                <td>前 2 小時 4/3（約 1.34×）、第 3 小時起 5/3（約 1.67×）</td>
+                <td>休息日 4/3・5/3・8/3；國定假日 8 小時內加發 1 日／雙倍</td>
+                <td>月薪 ÷ 240 換算、法定假日與補假同步</td>
+              </tr>
+              <tr>
+                <td><strong>香港（HK）</strong></td>
+                <td>依合約自訂 OT 倍率（1.25×／1.5×／2×）或固定補水</td>
+                <td>法定假日及休息日自訂倍率或津貼</td>
+                <td>強積金（MPF）與膳食交通津貼扣款對帳</td>
+              </tr>
+              <tr>
+                <td><strong>日本（JP）</strong></td>
+                <td>月 60 小時內 1.25×、超過 60 小時 1.50×</td>
+                <td>法定休日 1.35×；深夜 22:00–05:00 加給 +0.25×</td>
+                <td>多份打工掛け持ち統計與各都道府縣最低工資參考</td>
+              </tr>
+              <tr>
+                <td><strong>韓國（KR）</strong></td>
+                <td>5 人以上 1.50×；5 人以下依約定計薪</td>
+                <td>休日 8 小時內 1.50×、逾 8 小時 2.00×；夜間 +0.50×</td>
+                <td>每週 15 小時以上週休津貼（주휴수당）自動估算</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="tool-banner">
+        <div>
+          <h2>免下載立即試算：台灣勞基法加班費計算機</h2>
+          <p>輸入月薪或時薪與出勤日別（平日、休息日、國定假日、例假日），即時展開每段工時倍率與計算公式，還可一鍵複製明細。</p>
+        </div>
+        <a class="button" href="overtime-calculator-tw.html">開啟免費加班費計算機</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>常見問題</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>打卡算薪需要註冊帳號或連網嗎？資料會上傳嗎？</summary>
+          <p>不需要註冊，也沒有廣告與跨 App 追蹤。您的班表、打卡紀錄、薪資費率、收支與備註照片全部儲存在您自己的 iPhone 本機，完全可離線使用；僅在更新四地公開法定節假日快取時，唯讀發送地區代碼與年份。</p>
+        </details>
+        <details class="faq-item">
+          <summary>提前上班或延後下班打卡，會不會造成加班時數計算不準？</summary>
+          <p>不會。下班打卡時會彈出確認視窗，讓您直接選擇依「標準班次時長」、「實際打卡時長」或「自訂時數」計薪，也可設定依實際分鐘、15／30／60 分鐘為計算單位，下班後也能隨時修改下班打卡時間，同時保留原始打卡時間戳記。</p>
+        </details>
+        <details class="faq-item">
+          <summary>支援台灣勞基法的平日、休息日與國定假日加班費試算嗎？</summary>
+          <p>支援。打卡算薪內建台灣、香港、日本、韓國勞動基準與法定節假日，依月薪 ÷ 240 或時薪自動分階試算平日加班（前 2 小時 4/3、第 3 小時起 5/3）、休息日（4/3、5/3、8/3）與國定假日出勤，每一筆班次都列出透明薪資算式，也能自訂公司約定倍率或覆寫單班薪資。</p>
+        </details>
+        <details class="faq-item">
+          <summary>可以同時記錄多份兼職打工或固定班嗎？</summary>
+          <p>可以。您可以為正職、兼職或不同門市分別建立工作檔案，各自設定固定班、輪班或彈性排班、不同時薪／月薪／計件費率與發薪週期，並在月曆與報表中分別或合併統計。</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-box">
+      <h2>發薪日不用再翻對話紀錄對工時</h2>
+      <p>現在就免費下載打卡算薪，從今天的下一班開始把出勤、加班與實領薪資記得明明白白。</p>
+      <div class="hero-actions">
+        <a class="button" href="https://apps.apple.com/tw/app/id6847122066?pt=129045021&amp;ct=punchpay_web_tw&amp;mt=8">前往 App Store 下載</a>
+        <a class="button button-secondary" href="support.html?lang=zh-TW">查看使用教學</a>
+      </div>
+    </section>
   </main>
-  <footer>
-    <span>© 2026 arvin-manager · 打卡算薪</span>
-    <a href="https://github.com/arvin-manager/newshiftday-support">GitHub</a>
+
+  <footer class="site-footer">
+    <div class="footer-row">
+      <span>© 2026 arvin-manager · 打卡算薪（PunchPay）</span>
+      <div class="footer-links">
+        <a href="overtime-calculator-tw.html">台灣加班費計算機</a>
+        <a href="support.html?lang=zh-TW">使用支援</a>
+        <a href="privacy.html?lang=zh-TW">隱私權政策</a>
+        <a href="https://github.com/arvin-manager/newshiftday-support" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+    <div class="sibling-apps" aria-label="同系列獨立開發 App">
+      <span>更多實用工具：</span>
+      <a href="https://arvin-manager.github.io/">工時記錄大師 HourLedger</a>
+      <a href="https://arvin-manager.github.io/shiftlog-support/zh-tw.html">排班記 ShiftLog</a>
+      <a href="https://arvin-manager.github.io/timo/">Timo 專注計時</a>
+      <a href="https://arvin-manager.github.io/lunacycle/zh-TW/">LunaCycle 經期日曆</a>
+    </div>
   </footer>
-  <script src="site.js"></script>
+
+  <script>
+    (function () {
+      var lang = new URLSearchParams(location.search).get("lang");
+      var map = { "zh-HK": "zh-hk.html", "ja": "ja.html", "ko": "ko.html", "en": "en.html" };
+      if (lang && map[lang]) location.replace(map[lang]);
+    })();
+  </script>
 </body>
 </html>
